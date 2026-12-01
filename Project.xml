@@ -2,7 +2,7 @@
 <project>
 	<!-- _________________________ Application Settings _________________________ -->
 
-	<app title="Friday Night Funkin': Psych Engine" file="PsychEngine" packageName="com.shadowmario.psychengine" package="com.shadowmario.psychengine" main="Main" version="0.2.8" company="ShadowMario" />
+	<app title="AleFunkin-Engine" file="AF-Engine" packageName="com.alefunkin.alefunkinengine" package="com.alefunkin.alefunkinengine" main="Main" version="0.1.0" company="AleFunkin" />
 
 	<!--Switch Export with Unique ApplicationID and Icon-->
 	<set name="APP_ID" value="0x0100f6c013bbc000" />
@@ -210,5 +210,6 @@
 	<icon path="art/icons/icon16.png" size='16'/>
 	<icon path="art/icons/icon32.png" size='32'/>
 	<icon path="art/icons/icon64.png" size='64'/>
-	<icon path="art/icons/iconOG.png" if="mobile" /> <!-- i don't know what i'm doing -->
+	<icon path="art/icons/iconOG.png"/> <!-- i don't know what i'm doing -->
+	<icon path="art/icons/iconAle.png" if="mobile" />
 </project>
